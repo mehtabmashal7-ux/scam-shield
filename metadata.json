@@ -1,0 +1,6 @@
+{
+  "name": "Scam Shield",
+  "description": "AI-powered cybersecurity platform protecting your digital safety against scam messages, phishing emails, and suspicious URLs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
